@@ -64,7 +64,7 @@ or view logs in Discord if the webhook URL is set.
 
 ![Discord Log Example](images/1_discord_webhook.png)
 
-or view logs with HTML formatting:
+or view logs with HTML formatting (`pretty` parameter):
 
 ![HTML Log Example](images/2_html_formatting.png)
 
